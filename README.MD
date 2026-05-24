@@ -1,5 +1,13 @@
 # Taller sobre Operadores de Programación Reactiva
 
+## Integrantes
+
+| Nombre | Correo institucional |
+|--------|----------------------|
+| Juanita Parra | juanitapasu@unisabana.edu.co |
+| Alejandro Parra | alejandropaga@unisabana.edu.co |
+| Esteban Sequeda | estebansequeda@unisabana.edu.co |
+
 ## Objetivo
 
 El objetivo de este taller es aprender a utilizar al menos cinco operadores de programación reactiva utilizando RxJava o Reactor. Implementaremos ejemplos prácticos que muestran cómo estos operadores transforman y manejan flujos de datos de manera reactiva. Además, los estudiantes crearán su propio ejemplo para aplicar lo aprendido.
